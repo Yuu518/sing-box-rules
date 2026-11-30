@@ -2,7 +2,7 @@ name: Build rules files
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 23 * * *"
+    - cron: "0 18 * * *"
   push:
     branches:
       - master
@@ -139,6 +139,9 @@ jobs:
 
   delete-workflow-runs:
     runs-on: ubuntu-latest
+    needs: 
+      - build
+      - deploy-pages
     steps:
       - name: Delete Workflow Runs
         uses: Mattraks/delete-workflow-runs@v2.0.6
