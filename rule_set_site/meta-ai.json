@@ -1,0 +1,17 @@
+{
+  "version": 4,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ai.meta.com",
+        "aidemos.meta.com",
+        "llama.com",
+        "meta.ai",
+        "metaaiusercontent.com",
+        "metaaivm.com",
+        "muse.ai",
+        "vibes.ai"
+      ]
+    }
+  ]
+}
