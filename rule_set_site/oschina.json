@@ -1,0 +1,13 @@
+{
+  "version": 4,
+  "rules": [
+    {
+      "domain_suffix": [
+        "gitee.com",
+        "gitee.io",
+        "giteeusercontent.com",
+        "oschina.net"
+      ]
+    }
+  ]
+}
