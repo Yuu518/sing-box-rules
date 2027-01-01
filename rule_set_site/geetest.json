@@ -1,0 +1,13 @@
+{
+  "version": 4,
+  "rules": [
+    {
+      "domain": "geetest.datasink.sensorsdata.cn",
+      "domain_suffix": [
+        "geetest.com",
+        "geevisit.com",
+        "gsensebot.com"
+      ]
+    }
+  ]
+}
